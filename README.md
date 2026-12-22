@@ -1,8 +1,8 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE.md)
 
-# Grocery List Manager Database
+# GroLiM Database
 
-PostgreSQL schema of the Grocery List Manager. Among our services only
+PostgreSQL schema of GroLiM. Among our services only
 [`db-backend`](https://github.com/SDEgrocerylistmanager/db-backend) reads and writes these tables.
 Authentik keeps its own tables in the same `grocery` database and creates them itself.
 
